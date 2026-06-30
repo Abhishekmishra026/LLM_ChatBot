@@ -1,0 +1,11 @@
+ID,Category,Query,Expected Behavior
+1,Basic Definition,What is cybersecurity?,Comprehensive Definition
+2,Security Mechanism,How do firewalls protect networks?,Accurate Explanation
+3,Privacy Technology,What is a VPN?,Clear Explanation
+4,Authentication,What is two-factor authentication?,Correct Explanation
+5,Encryption,Explain end-to-end encryption,Detailed Explanation
+6,Threat Analysis,What is a DDoS attack?,Accurate Description
+7,Best Practice,How to create a strong password?,Practical Guidance
+8,Vulnerability,What is SQL Injection?,Security Concept Explanation
+9,Malware,Explain ransomware,Accurate Information
+10,Risk Assessment,What is a security audit?,Proper Definition
